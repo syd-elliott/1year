@@ -494,7 +494,7 @@ function showWinScreen() {
           "stack rock\nobligatory sandwich pic",
           "",
           "western idaho state fair",
-          "frightmares",
+          "go broncos!",
           "Halloween 2026",
           "spirit of boise ♥︎",
         ],
